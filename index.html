@@ -15,6 +15,15 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 html.motion-ready .reveal{opacity:0;transform:translateY(22px);filter:blur(3px);transition:opacity .68s cubic-bezier(.2,.7,.2,1),transform .68s cubic-bezier(.2,.7,.2,1),filter .68s ease;transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
 html.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0);filter:blur(0);will-change:auto}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.motion-ready .reveal,html.motion-ready .reveal.is-visible{opacity:1!important;transform:none!important;filter:none!important;transition:none!important;will-change:auto!important}.project,.box,.panel,.contact,.nav a{transition:none!important}.project:hover,.box:hover{transform:none;box-shadow:none}}
+
+/* Editorial hierarchy: clear reading type with terminal accents */
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+.brand,.nav,.prompt,.subtitle,.chip,.links a,.panelhead,.panelbody,.stat small,.sectitle span,.id,.tags span,.foot{font-family:var(--mono)}
+.hero h1{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:780;letter-spacing:-.055em}
+.sectitle{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700;letter-spacing:-.035em}
+.project h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;font-weight:680;letter-spacing:-.025em}
+.contact b{font:650 16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em}
+.intro{line-height:1.75;font-size:16px}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div><header class="bar"><div class="wrap barin"><a class="brand" href="#top">[DB] <span>/ ascii portfolio</span></a><nav class="nav"><a href="#about">about</a><a href="#projects">projects</a><a href="#stack">stack</a><a href="#contact">connect ↗</a></nav></div></header>
 <main class="wrap" id="top"><div class="hero"><div class="prompt">dhyan@ascii:~$ ./profile --intro</div><pre class="ascii" aria-label="ASCII portrait of a builder at a computer">        .-----------------------.
